@@ -169,6 +169,9 @@ On the installation manual of OwnCloud 7 you can read: "Disable all external app
 
 This procedure worked for me. I don't know it's not possible a direct migration and OwnCloud complains about the data base table already present... maybe somebody will answer.
 
+##From oclife 0.1.0 to 0.2.0 and from OwnCloud 6 or OwnCloud 7 or OwnCloud 8
+Never tested! Do it at your own risk!
+
 ##Final notes about the backup
 I was so hard on the backup because last month I lost all my data bases; since last year I shut down definitively my in house server and I rented a virtual server from a German company; one day I received an email where they stated that "They will proceed for special maintenance in the next 24 hours to the machines involving my services".
 
@@ -182,7 +185,14 @@ My BIG fault was to consider the virtual server on a server farm with temperatur
 Again, this is just the first release of the app and features can be added or improved.
 
 ##Localizations
-Actually only the English, French, Spanish (thank to Ivan Hoffmann) and Italian languages has been implemented; please feel free to send me your translations!
+Actually following translations are available:
+* Italian;
+* French;
+* German (thanks to Roland Wegmann);
+* Spanish (thanks to Ivan Hoffmann);
+* Finnish (thanks to Tomas Nybondas).
+
+Please feel free to send me your translations / improvements!
 
 ##Multiple languages tags
 I'm a Swiss resident; in Switzerland we currently use four languages plus English; the localization not only of the application but also of the data is a must. The infrastructure to add a single tag with multiple language is present; it need to be handled by the logic.

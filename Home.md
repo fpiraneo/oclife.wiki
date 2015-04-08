@@ -170,7 +170,23 @@ On the installation manual of OwnCloud 7 you can read: "Disable all external app
 This procedure worked for me. I don't know it's not possible a direct migration and OwnCloud complains about the data base table already present... maybe somebody will answer.
 
 ##From oclife 0.1.0 to 0.2.0 and from OwnCloud 6 or OwnCloud 7 or OwnCloud 8
-Never tested! Do it at your own risk!
+I upgraded a test system (and I'll go to do the same on my production server) from OC6 to OC8 passing through OC7 (direct upgrade from OC6 to OC8 is not allowed) without any issue.
+
+My recipe was:
+1. Some tags created with oclife 0.1.0 and tagged some documents;
+2. Back-up everything (files, configuration, data base);
+3. Completely erase ownCloud 6 directory and replaced with ownCloud 7;
+  NOTE: Keep safe your documents folder; maybe in the ownCloud folder too? Be careful!
+  NOTE: Keep the *config.php* file in a safe place, otherwise you won't be able to recovers your passwords and so on!!
+4. Put back the *config.php* file in the ownCloud 7 directory;
+5. On your browser recall the main page; it should start the update;
+6. Repeat from point 2 to point 5 replacing ownCloud 7 with ownCloud 8;
+7. Download from github.com the last version of oclife and unzip it on ownCloud's apps directory; be sure to adjust directory name (must be oclife) and permissions!
+8. As ownCloud administrator enable oclife; an update should start in seconds.
+9. Done.
+
+Note: The ownCloud update wizard doesn't worked for me and messed up everything, so please stay clear from witches and wizards... ;-)
+
 
 ##Final notes about the backup
 I was so hard on the backup because last month I lost all my data bases; since last year I shut down definitively my in house server and I rented a virtual server from a German company; one day I received an email where they stated that "They will proceed for special maintenance in the next 24 hours to the machines involving my services".
